@@ -1,4 +1,4 @@
-package com.example.api.dto;
+package com.happywrap.dto;
 
 import lombok.AllArgsConstructor;
 import lombok.Data;

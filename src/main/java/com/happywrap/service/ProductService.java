@@ -1,10 +1,11 @@
-package com.example.api.service;
+package com.happywrap.service;
 
-import com.example.api.dto.ProductDTO;
-import com.example.api.entity.Product;
-import com.example.api.repository.ProductRepository;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
+
+import com.happywrap.dto.ProductDTO;
+import com.happywrap.entity.Product;
+import com.happywrap.repository.ProductRepository;
 
 import java.util.List;
 import java.util.Optional;

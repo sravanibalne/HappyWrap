@@ -1,11 +1,12 @@
-package com.example.api.controller;
+package com.happywrap.controller;
 
-import com.example.api.dto.ProductDTO;
-import com.example.api.service.ProductService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
+
+import com.happywrap.dto.ProductDTO;
+import com.happywrap.service.ProductService;
 
 import java.util.List;
 import java.util.Optional;

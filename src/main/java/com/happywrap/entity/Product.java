@@ -1,4 +1,4 @@
-package com.example.api.entity;
+package com.happywrap.entity;
 
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;

@@ -1,8 +1,9 @@
-package com.example.api.repository;
+package com.happywrap.repository;
 
-import com.example.api.entity.Product;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
+
+import com.happywrap.entity.Product;
 
 import java.util.Optional;
 
